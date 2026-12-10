@@ -1,0 +1,89 @@
+body
+{
+  background-color: #2b2b2b; /* Cinza escuro */
+  color: #ffffff;            /* Letras brancas */
+  font-family: 'Times New Roman', Times, georgia;
+}
+a, a:visited, a:hover, a:active {
+  color: #64b5f6; /* Azul claro fixo */
+}
+/* Container que segura o botão e o menu */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  font-family: 'times new roman', sans-serif;
+}
+
+/* Estilo do botão */
+.dropbtn {
+  background-color: #333333;
+  color: white;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dropbtn:hover {
+  background-color: #3b353f;
+}
+
+/* Estilo da caixa do menu (escondida por padrão) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #333232;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  border-radius: 5px;
+  z-index: 1;
+  margin-top: 5px;
+}
+
+/* Estilo dos hiperlinks */
+.dropdown-content a {
+  color: #ebe6e6;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Cor ao passar o mouse nos links */
+.dropdown-content a:hover {
+  background-color: #1c1c1d;
+  border-radius: 5px;
+}
+
+/* Classe ativada pelo JS para exibir o menu */
+.mostrar {
+  display: block;
+}
+@media all and (max-width:640px){
+
+nav
+  {
+height:100%;
+  }
+  nav li
+  {display:block;
+  padding: 10px;
+margin: 0px;}
+}
+@media all and (min-width:960px){
+
+body
+  {
+width:960px;
+margin:auto;
+  }
+}
+footer
+{
+background-color:#2b2b2b;
+color:#FFFFFF;
+font-family:courier new;
+font-size:20px;
+text-align:center;
+padding:16px;
+}
